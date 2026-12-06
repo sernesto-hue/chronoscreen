@@ -1,0 +1,6 @@
+{
+  "name": "ChronoScreen — Dépistage du Trouble du Travail Posté",
+  "description": "Outil clinique de dépistage du trouble du sommeil lié au travail posté (SWDSQ Barger 2012, Epworth, ISI, Stanford Sleepiness Scale) avec génération instantanée d'un compte rendu médical prêt à copier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
